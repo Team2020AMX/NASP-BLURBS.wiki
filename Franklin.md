@@ -37,3 +37,22 @@ Por lo cual no encontramos un cobro extra de $72.49 como nos comentas, si en dad
 
 Espero que esta información le sea util
 
+
+
+-----------------------------------------------------------------------------------------------------------------------------
+
+Los pedidos que se te han cobrado con esta tarjeta mastercard son los siguientes. 
+
+114-6423891-1908242 	Sunday, October 13, 2019	$87.09
+114-6423891-1908242 	Sunday, October 13, 2019	$63.88
+114-6750807-7837861 	Sunday, October 13, 2019	$34.80
+114-1477990-9985843 	Saturday, October 12, 2019	$57.65
+Total------------------------------------------$243.42
+
+Como puedes observar son $243.42  de acuerdo a la suma total de los articulos pedidos durante esas fechas y no la cantidad de $249.92 como nos indicas. 
+
+Me gustaria aclarar que el pedido #114-6690553-0708234 que realizaste el dia 16 de Octubre del 2019 por la cantidad de $35.91 con esa misma tarjeta solo hemos enviado una autorizacion del cargo.
+
+Nosotros ya te hemos realizado el reembolso de los articulos que no recibiste siendo un total de  $97.95. Hasta el momento no hay mas reembolsos que realizar.
+
+El cobro que deberia de aparecer en tu tarjeta mastercard por las ordenes que has realizado con nosotros debe de ser un total de $279.33 y no de $378.28 como me comentabas al inicio.
