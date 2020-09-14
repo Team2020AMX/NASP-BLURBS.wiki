@@ -1,4 +1,4 @@
-Salut Diane,
+Bonjour Diane,
 
 Je suis Luisa de la plateforme du service client d'Amazon aux États-Unis.
 
