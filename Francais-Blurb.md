@@ -1,22 +1,28 @@
-Hola [NOMBRE DEL CLIENTE]
-Le saluda [NOMBRE DEL CLIENTE] de Amazon servicio al cliente plataforma de Mexico, he
-recibido su consulta el día de hoy, es un placer poder asistirle.
-Muchas gracias por contactarnos, comprendo que nos contacta debido a que tuvo
-inconvenientes con [issue] [empathy statements]
+Salut Diane,
 
-En este caso [NOMBRE DEL CLIENTE] le comento que nosotros somos Amazon.com.MX la
-plataforma de Amazon Mexico y este pedido se realizo en nuestra plataforma de Amazon Canada
-y como comprendera son plataformas independientes y diferentes, pero no se preocupe
-[NOMBRE DEL CLIENTE], le comento que ya he escalado la situacion con agentes de Amazon
-España para que se contacten con usted y resuelvan este inconveniente.
+Je suis Luisa de la plateforme du service client d'Amazon aux États-Unis.
 
-Estará recibiendo un correo electrónico con la resolución de su caso en breve en un plazo maximo
-de 24 horas, así que no debe preocuparse, espero que esta información y mi asistencia sean de
-su agrado, en caso de que no se contacten con usted o que usted directamente desee contactarse
-con su plataforma correspondiente para agilizar el proceso y realizar su consulta puede hacerlo
-en el siguiente enlace.
+J'ai reçu votre demande aujourd'hui, c'est un plaisir de vous aider.
+Merci beaucoup de nous avoir contactés, je comprends que vous nous contactez car vous aviez
+problèmes avec votre commande et demander un remboursement
+
+Dans ce cas, Diane lui a dit que nous sommes Amazon.COM le
+Plateforme Amazon United States et cette commande a été passée sur notre plateforme Amazon Canada
+et comme vous le comprenez, ce sont des plates-formes indépendantes et différentes, mais ne vous inquiétez pas
+Diane, je vous dis que j'ai déjà aggravé la situation avec les agents Amazon
+Canada pour vous contacter et résoudre ce problème.
+
+Vous recevrez un e-mail avec la résolution de votre cas sous peu dans un délai maximum
+24 heures, donc pas besoin de s'inquiéter, j'espère que ces informations et mon assistance sont de
+à votre goût, au cas où ils ne vous contacteraient pas ou si vous souhaiteriez directement contacter
+avec sa plateforme correspondante pour rationaliser le processus et faire votre demande, vous pouvez
+Dans le lien suivant.
 
 https://www.amazon.ca/gp/help/contact-us/general-questions.html
-También puede comunicarse a los siguientes números de teléfono de forma gratuita:
-Nacional Canada: 900 803 707 (gratuito)
-Internacional: +34 911 230 420 (Podrian aplicar cargos)
+Vous pouvez également contacter gratuitement les numéros de téléphone suivants:
+National Canada: 900803707 (gratuit)
+International: +34911230420 (des frais peuvent s'appliquer)
+
+Je m'excuse si vous ne pouvez pas comprendre correctement la traduction de mon e-mail, mais parce que c'est uniquement sur Amazon.Com que je sers en espagnol, j'ai utilisé un traducteur.
+
+J'espère votre compréhension
