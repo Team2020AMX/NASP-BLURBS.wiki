@@ -31,11 +31,14 @@ También puede comunicarse a los siguientes números de teléfono de forma gratu
 +34 800 810 251
 +34 91 123 04 13 (de pago).
 
+Correo: clientes@amazon.es
 
 Pero si necesita cualquier otra ayuda de nuestra plataforma de Estados Unidos, no dude en
 contactarnos en cualquier momento.
 
-Puede hacerlo visitando nuestras páginas de Ayuda (http://www.amazon.com/help). Desde allí,
+Puede hacerlo visitando nuestras páginas de Ayuda (http://www.amazon.com/help). 
+
+Desde allí,
 seleccione "Necesita más ayuda" y luego haga clic en "Contáctenos". También puede llamarnos
 usando los siguientes números:
 
